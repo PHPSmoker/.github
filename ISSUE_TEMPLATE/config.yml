@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: PHPSmoker Studio Website
+    url: https://phpsmoker.pl
+    about: Official PHPSmoker Studio website and project overview
+  - name: Browse All PHPSmoker Studio Tools
+    url: https://github.com/PHPSmoker
+    about: EventCut Studio, Video Montage Studio & AI Video Director MCP

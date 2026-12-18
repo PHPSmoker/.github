@@ -1,0 +1,29 @@
+name: Feature Request
+description: Suggest an improvement or new local video workflow idea (EN / PL)
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea that makes local video editing faster or cleaner? Feel free to write in **English or Polish**.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What workflow problem are you trying to solve? / Jaki problem chcesz rozwiązać?
+      description: Describe what currently feels slow, tedious, or missing in your editing workflow.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution / Proponowane rozwiązanie
+      description: How should it work from a user's perspective?
+    validations:
+      required: true
+  - type: checkboxes
+    id: local_fit
+    attributes:
+      label: Ecosystem fit
+      options:
+        - label: Works 100% locally (no cloud accounts or paid APIs required)
